@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GREEN-API Client</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="left-panel">
+    <h3>Настройки</h3>
+    <input type="text" id="idInstance" placeholder="idInstance">
+    <input type="text" id="apiTokenInstance" placeholder="apiTokenInstance">
+
+    <button onclick="getSettings()">getSettings</button>
+    <button onclick="getStateInstance()">getStateInstance</button>
+
+    <div class="method-block">
+        <label>sendMessage</label>
+        <input type="text" id="chatId" placeholder="79991234567">
+        <textarea id="message" placeholder="Текст сообщения"></textarea>
+        <button onclick="sendMessage()">sendMessage</button>
+    </div>
+
+    <div class="method-block">
+        <label>sendFileByUrl</label>
+        <input type="text" id="chatIdFile" placeholder="79991234567">
+        <input type="text" id="fileUrl" placeholder="https://example.com">
+        <button onclick="sendFileByUrl()">sendFileByUrl</button>
+    </div>
+</div>
+
+<div class="right-panel">
+    <h3>Ответ:</h3>
+    <textarea id="response" readonly></textarea>
+</div>
+<script src="/static/js/main.js"></script>
+</body>
+</html>
